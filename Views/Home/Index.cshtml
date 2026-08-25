@@ -1,8 +1,31 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="Resultado" method="get">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required><br><br>
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+        <label for="edad">Fecha de Nacimiento:</label>
+        <input type="date" id="edad" name="edad" required><br><br>
+
+        <label for="tipo">Tipo de Comida:</label>
+        <input type="radio" id="tipo" name="tipo"  value="Caliente"required><br><br>
+        <input type="radio" id="tipo" name="tipo" value="Frío"required><br><br>
+
+        <label for="cantidadPersonas">Cantidad de Personas:</label>
+        <input type="number" id="cantidadPersonas" name="cantidadPersonas" required><br><br>
+
+        <label for="presupuesto">Presupuesto:</label>
+        <input type="number" id="presupuesto" name="presupuesto" required><br><br>
+
+        <input type="submit" value="Enviar">
+        
+    </form>
+</body>
+</html>
+
