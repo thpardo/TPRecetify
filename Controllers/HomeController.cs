@@ -29,8 +29,14 @@ public class HomeController : Controller
         return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
 
-    public IActionResult Resultado()
+    public IActionResult GenerarSugerencia(SugeridorReceta receta)
     {
-        return View();
+        ViewBag.Nombre = receta.Nombre;
+        ViewBag.Edad = receta.CalcularEdad();
+        ViewBag.Tiempo = receta.CalcularTiempo();
+        ViewBag.Plato = receta.DeterminarPlato();
+        ViewBag.CantidadPersonas = receta.CantidadPersonas;
+        ViewBag.Dificultad = receta.DeterminarDificultad();
+        return View("GenerarSugerencia");
     }
 }

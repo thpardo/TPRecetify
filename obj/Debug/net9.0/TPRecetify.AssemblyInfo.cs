@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TPRecetify")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2db5f5581f2fb495a9dfe942069dfa01b2dcb89a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f12fcfa53569134a5290567c5eb17ec6ee4f3fc")]
 [assembly: System.Reflection.AssemblyProductAttribute("TPRecetify")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TPRecetify")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

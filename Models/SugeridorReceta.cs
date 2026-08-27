@@ -8,14 +8,6 @@ public class SugeridorReceta
     public int Presupuesto { get; set; }
     public int CantidadPersonas { get; set; }
 
-    public SugeridorReceta(string nombre, DateTime fechaNacimiento, string tipoComida, int presupuesto, int cantidadPersonas)
-    {
-        Nombre = nombre;
-        FechaNacimiento = fechaNacimiento;
-        TipoComida = tipoComida;
-        Presupuesto = presupuesto;
-        CantidadPersonas = cantidadPersonas;
-    }
 
     public int CalcularEdad()
     {

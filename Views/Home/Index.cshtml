@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="Resultado" method="get">
+    <form action="/Home/GenerarSugerencia" method="get">
         <label for="nombre">Nombre:</label>
         <input type="text" id="nombre" name="nombre" required><br><br>
 
@@ -14,14 +14,14 @@
         <input type="date" id="edad" name="edad" required><br><br>
 
         <label for="tipo">Tipo de Comida:</label>
-        <input type="radio" id="tipo" name="tipo"  value="Caliente"required><br><br>
-        <input type="radio" id="tipo" name="tipo" value="Frío"required><br><br>
+        <input type="radio" id="tipo" name="tipo"  value="Caliente" required> Caliente <br><br>
+        <input type="radio" id="tipo" name="tipo" value="Frío"required> Frío <br><br>
 
         <label for="cantidadPersonas">Cantidad de Personas:</label>
-        <input type="number" id="cantidadPersonas" name="cantidadPersonas" required><br><br>
+        <input type="number" min="1" max="20" id="cantidadPersonas" name="cantidadPersonas" required><br><br>
 
         <label for="presupuesto">Presupuesto:</label>
-        <input type="number" id="presupuesto" name="presupuesto" required><br><br>
+        <input type="number" min="1" id="presupuesto" name="presupuesto" required><br><br>
 
         <input type="submit" value="Enviar">
         
